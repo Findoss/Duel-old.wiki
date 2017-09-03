@@ -1,1 +1,1 @@
-Welcome to the Duel wiki!
+Welcome to the Duel wiki! test commit
