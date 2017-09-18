@@ -4,6 +4,8 @@
 Типы рун0 - пустая (удаленная) руна1 - атакующая руна2 - лечащая руна3 - руна магии 14 - руна магии 25 - руна магии 36 - радужная руна
 
 **Kind**: global class  
+***
+
 
 * [Rune](#Rune)
     * [new Rune(type)](#new_Rune_new)
@@ -22,18 +24,24 @@
 | --- | --- |
 | type | <code>Number</code> | 
 
+***
+
 <a name="Rune+type"></a>
 
 ### rune.type : <code>Number</code>
 Тип руны
 
 **Kind**: instance property of [<code>Rune</code>](#Rune)  
+***
+
 <a name="Rune+oldType"></a>
 
 ### rune.oldType : <code>Number</code>
 Предыдущий тип руны
 
 **Kind**: instance property of [<code>Rune</code>](#Rune)  
+***
+
 <a name="Rune+newRandomType"></a>
 
 ### rune.newRandomType(maxCountType) ⇒ <code>Number</code>
@@ -46,6 +54,8 @@
 | --- | --- | --- |
 | maxCountType | <code>Number</code> | Максимальный допустимый тип руны |
 
+***
+
 <a name="Rune+newType"></a>
 
 ### rune.newType(type)
@@ -56,5 +66,7 @@
 | Param | Type | Description |
 | --- | --- | --- |
 | type | <code>Number</code> | Тип руны |
+
+***
 
  })

@@ -1,5 +1,3 @@
-[**← HOME**](https://github.com/Findoss/Duel)  
-
 # Техническая часть
 
 ### Платформа

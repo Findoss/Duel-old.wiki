@@ -5,6 +5,8 @@
 
 **Kind**: global class  
 **Emits**: <code>event:Queue</code>  
+***
+
 
 * [Queue](#Queue)
     * [.isRender](#Queue+isRender) : <code>Boolean</code>
@@ -21,12 +23,16 @@
 
 **Kind**: instance property of [<code>Queue</code>](#Queue)  
 **Default**: <code>false</code>  
+***
+
 <a name="Queue+queue"></a>
 
 ### queue.queue : <code>Array</code>
 Очередь
 
 **Kind**: instance property of [<code>Queue</code>](#Queue)  
+***
+
 <a name="Queue+add"></a>
 
 ### queue.add(context, command, isBlocking, ...args)
@@ -41,22 +47,30 @@
 | isBlocking | <code>Boolean</code> | TRUE - блокирущий режим                             FALSE - НЕ блокирущий режим |
 | ...args | <code>\*</code> | Параметры команды/анимации |
 
+***
+
 <a name="Queue+play"></a>
 
 ### queue.play()
 Воспроизведение команды/анимации из очереди (рекурсия)
 
 **Kind**: instance method of [<code>Queue</code>](#Queue)  
+***
+
 <a name="Queue+event_onPlay"></a>
 
 ### "onPlay"
 Вызывается после запуска проигрывания очередной команды/анимации
 
 **Kind**: event emitted by [<code>Queue</code>](#Queue)  
+***
+
 <a name="Queue+event_onAdd"></a>
 
 ### "onAdd"
 Вызывается после добаления команды/анимации в очередь
 
 **Kind**: event emitted by [<code>Queue</code>](#Queue)  
+***
+
  })
