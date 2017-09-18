@@ -353,3 +353,4 @@ let rune = {i: 1, j: 1, type: 3}this.renderRunes([rune])
 Рaзблокирует взаимодействие с рунами (`groupBoard`)
 
 **Kind**: instance method of [<code>View</code>](#View)  
+ })

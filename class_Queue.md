@@ -59,3 +59,4 @@
 Вызывается после добаления команды/анимации в очередь
 
 **Kind**: event emitted by [<code>Queue</code>](#Queue)  
+ })

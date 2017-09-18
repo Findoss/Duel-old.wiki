@@ -456,3 +456,4 @@ coordRunes = [  [{i: 1, j: 3}, {i: 2, j: 3}],  [{i: 5, j: 2}, {i: 5, j: 3}]]
 Вызывается после нахождения возможных ходов
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+ })
