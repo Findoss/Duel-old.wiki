@@ -5,8 +5,6 @@
 
 **Kind**: global class  
 **Emits**: <code>event:View</code>  
-***
-
 
 * [View](#View)
     * [new View(game, configSpriteRune, [marginRune], [marginBoardX], [marginBoardY])](#new_View_new)
@@ -53,16 +51,12 @@
 | [marginBoardX] | <code>Number</code> | <code>100</code> | Отступ от края экрана по оси Х |
 | [marginBoardY] | <code>Number</code> | <code>100</code> | Отступ от края экрана по оси Y |
 
-***
-
 <a name="View+linkGame"></a>
 
 ### view.linkGame : <code>Phaser.State</code>
 Ссылка на игровую сцену
 
 **Kind**: instance property of [<code>View</code>](#View)  
-***
-
 <a name="View+multiplierSpeedAnimation"></a>
 
 ### view.multiplierSpeedAnimation : <code>Number</code>
@@ -70,40 +64,30 @@
 
 **Kind**: instance property of [<code>View</code>](#View)  
 **Default**: <code>1</code>  
-***
-
 <a name="View+board"></a>
 
 ### view.board : <code>Array.&lt;rune&gt;</code>
 Игровое поле спрайтов-рун
 
 **Kind**: instance property of [<code>View</code>](#View)  
-***
-
 <a name="View+tweensSuggestion"></a>
 
 ### view.tweensSuggestion : <code>Array.&lt;Phaser.Tween&gt;</code>
 Массив анимаций-подсказок
 
 **Kind**: instance property of [<code>View</code>](#View)  
-***
-
 <a name="View+groupBoard"></a>
 
 ### view.groupBoard : <code>Phaser.Group</code>
 Группа спрайтов-рун
 
 **Kind**: instance property of [<code>View</code>](#View)  
-***
-
 <a name="View+groupSuggestion"></a>
 
 ### view.groupSuggestion : <code>Phaser.Group</code>
 Группа спрайтов-подсказок
 
 **Kind**: instance property of [<code>View</code>](#View)  
-***
-
 <a name="View+marginRune"></a>
 
 ### view.marginRune : <code>Number</code>
@@ -111,8 +95,6 @@
 
 **Kind**: instance property of [<code>View</code>](#View)  
 **Default**: <code>10</code>  
-***
-
 <a name="View+marginBoardX"></a>
 
 ### view.marginBoardX : <code>Number</code>
@@ -120,8 +102,6 @@
 
 **Kind**: instance property of [<code>View</code>](#View)  
 **Default**: <code>100</code>  
-***
-
 <a name="View+marginBoardY"></a>
 
 ### view.marginBoardY : <code>Number</code>
@@ -129,24 +109,18 @@
 
 **Kind**: instance property of [<code>View</code>](#View)  
 **Default**: <code>100</code>  
-***
-
 <a name="View+configSpriteRune"></a>
 
 ### view.configSpriteRune : <code>json</code>
 Конфигурация спрайта-руны
 
 **Kind**: instance property of [<code>View</code>](#View)  
-***
-
 <a name="View+blockRunes"></a>
 
 ### view.blockRunes()
 Блокирует взаимодействие с рунами (`groupBoard`)
 
 **Kind**: instance method of [<code>View</code>](#View)  
-***
-
 <a name="View+cleanRunes"></a>
 
 ### view.cleanRunes(coordRunes)
@@ -158,16 +132,12 @@
 | --- | --- | --- |
 | coordRunes | [<code>Array.&lt;coordRune&gt;</code>](#coordRune) | Координаты рун |
 
-***
-
 <a name="View+cleanSuggestion"></a>
 
 ### view.cleanSuggestion()
 Останавливает все анимации подсказок (`tweensSuggestion`) и удаляет объкты (`groupSuggestion`)
 
 **Kind**: instance method of [<code>View</code>](#View)  
-***
-
 <a name="View+getIndexs"></a>
 
 ### view.getIndexs(rune) ⇒ [<code>coordRune</code>](#coordRune)
@@ -178,8 +148,6 @@
 | Param | Type | Description |
 | --- | --- | --- |
 | rune | <code>Phaser.Sprite</code> | Спрайт-руны |
-
-***
 
 <a name="View+initRune"></a>
 
@@ -209,8 +177,6 @@
 | animations | <code>Phaser.Animation</code> | <code>configSpriteRune.animations</code> | Анимации |
 | events | <code>Phaser.Event</code> | <code>configSpriteRune.events</code> | События |
 
-***
-
 <a name="View+posXRune"></a>
 
 ### view.posXRune(j) ⇒ <code>Number</code>
@@ -222,8 +188,6 @@
 | --- | --- | --- |
 | j | <code>Number</code> | Номер колонки |
 
-***
-
 <a name="View+posYRune"></a>
 
 ### view.posYRune(i) ⇒ <code>Number</code>
@@ -234,8 +198,6 @@
 | Param | Type | Description |
 | --- | --- | --- |
 | i | <code>Number</code> | Номер строки |
-
-***
 
 <a name="View+renderAllSuggestion"></a>
 
@@ -250,8 +212,6 @@
 | coordRunes | [<code>Array.Array.&lt;coordAndTypeRune&gt;</code>](#coordAndTypeRune) | Массив пар координат рун |
 | configSuggestionSprite | <code>Config.Sprite</code> | Конфигурация спрайта |
 
-***
-
 <a name="View+renderBoard"></a>
 
 ### view.renderBoard(board) ⇒ <code>Phaser.Tween</code>
@@ -264,8 +224,6 @@
 | --- | --- | --- |
 | board | <code>Array.Array.Number</code> | Игровое поле |
 
-***
-
 <a name="View+renderDeleteBoard"></a>
 
 ### view.renderDeleteBoard()
@@ -275,8 +233,6 @@
 **Todo**
 
 - [ ] доделать анимацию
-
-***
 
 <a name="View+renderDeleteRunes"></a>
 
@@ -294,8 +250,6 @@
 | --- | --- | --- |
 | coordRunes | <code>Array.coordRune</code> | Координаты рун |
 
-***
-
 <a name="View+renderDrop"></a>
 
 ### view.renderDrop(coordRunes) ⇒ <code>Phaser.Tween</code>
@@ -308,8 +262,6 @@
 | --- | --- | --- |
 | coordRunes | [<code>Array.&lt;coordRune&gt;</code>](#coordRune) | Координаты рун |
 
-***
-
 <a name="View+renderRefull"></a>
 
 ### view.renderRefull(coordRunes) ⇒ <code>Phaser.Tween</code>
@@ -321,8 +273,6 @@
 | Param | Type | Description |
 | --- | --- | --- |
 | coordRunes | [<code>Array.&lt;coordRune&gt;</code>](#coordRune) | Координаты рун |
-
-***
 
 <a name="View+renderRunes"></a>
 
@@ -343,8 +293,6 @@
 ```js
 let rune = {i: 1, j: 1, type: 3}this.renderRunes([rune])
 ```
-***
-
 <a name="View+renderSuggestion"></a>
 
 ### view.renderSuggestion(coordRuneOne, coordRuneTwo, configSuggestionSprite, [delayShow]) ⇒ <code>Phaser.Tween</code>
@@ -371,8 +319,6 @@ let rune = {i: 1, j: 1, type: 3}this.renderRunes([rune])
 | alpha | <code>Number</code> | <code>0</code> | Прозрачность |
 | anchor | <code>Phaser.Point</code> | <code>0.1</code> | Точка вращения |
 
-***
-
 <a name="View+renderSwap"></a>
 
 ### view.renderSwap(coordRuneOne, coordRuneTwo, [speedAnimation], [delayAnimation]) ⇒ <code>Phaser.Tween</code>
@@ -388,8 +334,6 @@ let rune = {i: 1, j: 1, type: 3}this.renderRunes([rune])
 | [speedAnimation] | <code>Number</code> | <code>500</code> | Скорость анимации |
 | [delayAnimation] | <code>Number</code> | <code>0</code> | Задержка анимации |
 
-***
-
 <a name="View+swap"></a>
 
 ### view.swap(coordRuneOne, coordRuneTwo)
@@ -403,14 +347,10 @@ let rune = {i: 1, j: 1, type: 3}this.renderRunes([rune])
 | coordRuneOne | [<code>coordRune</code>](#coordRune) | Координата первой руны |
 | coordRuneTwo | [<code>coordRune</code>](#coordRune) | Координата второй руны |
 
-***
-
 <a name="View+unBlockRunes"></a>
 
 ### view.unBlockRunes()
 Рaзблокирует взаимодействие с рунами (`groupBoard`)
 
 **Kind**: instance method of [<code>View</code>](#View)  
-***
-
  })
