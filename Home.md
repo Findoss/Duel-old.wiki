@@ -1,38 +1,93 @@
 # Техническая часть
 
-### Платформа
+## Платформа
 Браузер
 
-### Клиент
+## Клиент
 Phaser.js (на рассмотрении)
 
-### Сервер
+## Сервер
 Node.js  
 Socket.io  
 Express.js
 
-### todo Структура проекта
+## Структура проекта
+`│  ├─  └─`
+
 ```
+├─client
+│	├─audio
+│	├─images
+│	├─scripts
+│	│	├─classes
+│	│	│	├─board.js
+│	│	│	├─player.js
+│	│	│	├─queue.js
+│	│	│	├─rune.js
+│	│	│	├─stroke.js
+│	│	│	├─view.js
+│	│	│	└─view_player.js
+│	│	├─states
+│	│	│	├─main_menu.js
+│	│	│	├─play_game.js
+│	│	│	├─preloader.js
+│	│	│	└─sandbox.js
+│	│	├─config.js
+│	│	├─debug.js
+│	│	├─main.js
+│	│	├─textures.js
+│	│	└─utils.js
+│	├─styles
+│	│	└─main.css
+│	├─favicon.png
+│	├─humans.txt
+│	└─index.html
+├─database
+│	└─?
+├─docs
+│	├─class_*.md
+│	└─Home.md
+├─media
+│	├─battle_gameplay.png
+│	├─core_gameplay.png
+│	├─graphic.png
+│	└─last_result.gif
+├─node_modules
+├─server
+│	├─configs
+│	├─logs
+│	└─index.js
+├─tests
+├─utils
+│	├─docs_template
+│	│	└─members.hbs
+│	└─docs_build.js
+├─.gitignore
+├─package.json
+├─README.md
+├─setting.md
+└─todo.md
 ```
 
-### todo Разворачивание проекта
-0.
+## Разворачивание проекта
+0. `install node.js`
+0. `$ npm i`
 
-### Графика
-Растровая.
-Формат png.
-Цветовая схема RGBa.
+## Графика
+Растровая.  
+Формат png.  
+Цветовая схема RGBa.  
 
-### Требование к GIT
+## Требование к GIT
 ![branches](https://habrastorage.org/storage/4bf7e68c/49e29c35/3a01bd6b/782a1be3.png)
 
-#### Главная ветвь (master)
+### Главная ветвь (master)
 Мы считаем ветку origin/master главной. То есть, исходный код в ней должен находиться в состоянии production-ready в любой произвольный момент времени.
 
-#### Ветвь разработки (develop)
+### Ветвь разработки (develop)
 Ветвь origin/develop мы считаем главной ветвью для разработки. Хранящийся в ней код в любой момент времени должен содержать самые последние изданные изменения, необходимые для следующего релиза.
 
-#### Ветви функциональностей (feature branches)
+### Ветви функциональностей (feature branches)
 Могут порождаться от: **develop**  
 Должны вливаться в: **develop**  
 Возможность удаления: true  
@@ -45,7 +100,7 @@ Express.js
 `$ git branch -d myfeature`  
 `$ git push origin develop`  
 
-#### Ветви релизов (release branches)
+### Ветви релизов (release branches)
 Могут порождаться от: **develop**  
 Должны вливаться в: **develop** и **master**  
 Возможность удаления: true  
@@ -62,7 +117,7 @@ Express.js
 `$ git checkout develop`  
 `$ git merge --no-ff release-1.2`
 
-#### Ветви исправлений (hotfix branches)
+### Ветви исправлений (hotfix branches)
 Могут порождаться от: **master**  
 Должны вливаться в: **develop** и **master**  
 Возможность удаления: true  
@@ -85,7 +140,7 @@ update develop
 
 `$ git branch -d hotfix-1.2.1`  
 
-#### Коммиты
+### Коммиты
 Указываем тип коммита и область действия (scope)  
 
 | тип  | описание |
@@ -98,22 +153,22 @@ update develop
 | test     | всё, что связано с тестированием |  
 | chore    | обычное обслуживание кода |  
 
-`chore (Gruntfile.js) add watch task`
+Пример: `chore (Gruntfile.js) add watch task`
 
 
-### Требование к коду
+## Требование к коду
 [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
 
-#### Именование
+### Именование
 Именование файлов строчными буквами, разделитель - нижнее подчеркивание ( _ )  
 Именование селекторов в стилях строчными буквами, разделитель - дефис ( - )  
 Именование в JS по стандарту [standardjs.com](https://standardjs.com)  
 
 Позиция (положение на экроне) → x (horizontal), y (vertical)  
 Индексы (положение в массиве) → i (row), j (colomn)  
-Тег недоделанных или подлежащих пересмотрению частей кода → todo  
+Тег недоделанных или подлежащих пересмотрению частей кода → `todo`  
 
-### Утилиты
+## Утилиты
 Для сборки дкументации используйте команду  
 `$ npm run doc`  
 
