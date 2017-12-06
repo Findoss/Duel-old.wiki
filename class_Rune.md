@@ -10,6 +10,7 @@
     * [.newRandomType(maxCountType)](#Rune+newRandomType) ⇒ <code>Number</code>
     * [.newType(type)](#Rune+newType)
 
+
 <a name="new_Rune_new"></a>
 
 ### new Rune(type)
@@ -20,18 +21,24 @@
 | --- | --- |
 | type | <code>Number</code> | 
 
+
+***
 <a name="Rune+type"></a>
 
 ### rune.type : <code>Number</code>
 Тип руны
 
 **Kind**: instance property of [<code>Rune</code>](#Rune)  
+
+***
 <a name="Rune+oldType"></a>
 
 ### rune.oldType : <code>Number</code>
 Предыдущий тип руны
 
 **Kind**: instance property of [<code>Rune</code>](#Rune)  
+
+***
 <a name="Rune+newRandomType"></a>
 
 ### rune.newRandomType(maxCountType) ⇒ <code>Number</code>
@@ -44,6 +51,8 @@
 | --- | --- | --- |
 | maxCountType | <code>Number</code> | Максимальный допустимый тип руны |
 
+
+***
 <a name="Rune+newType"></a>
 
 ### rune.newType(type)
@@ -55,4 +64,6 @@
 | --- | --- | --- |
 | type | <code>Number</code> | Тип руны |
 
+
+***
  })

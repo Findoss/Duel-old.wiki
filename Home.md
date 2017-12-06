@@ -104,7 +104,7 @@ update develop
 ### Требование к коду
 [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
 
-## Именование
+#### Именование
 Именование файлов строчными буквами, разделитель - нижнее подчеркивание ( _ )  
 Именование селекторов в стилях строчными буквами, разделитель - дефис ( - )  
 Именование в JS по стандарту [standardjs.com](https://standardjs.com)  
@@ -117,7 +117,7 @@ update develop
 Для сборки дкументации используйте команду  
 `$ npm run doc`  
 
-## Документация по инструментам
-[JSdoc](http://usejsdoc.org/index.html)
-[JSdoc to markdown](https://github.com/jsdoc2md/jsdoc-to-markdown)
-[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+## Документация по инструментам  
+[JSdoc](http://usejsdoc.org/index.html)  
+[JSdoc to markdown](https://github.com/jsdoc2md/jsdoc-to-markdown)  
+[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  

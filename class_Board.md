@@ -51,6 +51,7 @@
     * ["onFindClusters"](#Board+event_onFindClusters)
     * ["onFindMoves"](#Board+event_onFindMoves)
 
+
 <a name="new_Board_new"></a>
 
 ### new Board([rows], [columns], [maxTypeGenerateRunes])
@@ -63,42 +64,56 @@
 | [columns] | <code>Number</code> | <code>6</code> | Количество колонок поля |
 | [maxTypeGenerateRunes] | <code>Number</code> | <code>5</code> | Количество типов генерируемых рун на поле (от 1 до maxTypeGenerateRunes) |
 
+
+***
 <a name="Board+rows"></a>
 
 ### board.rows : <code>Number</code>
 Количество колонок поля
 
 **Kind**: instance property of [<code>Board</code>](#Board)  
+
+***
 <a name="Board+columns"></a>
 
 ### board.columns : <code>Number</code>
 Количество строк поля
 
 **Kind**: instance property of [<code>Board</code>](#Board)  
+
+***
 <a name="Board+maxTypeGenerateRunes"></a>
 
 ### board.maxTypeGenerateRunes : <code>Number</code>
 Количество типов генерируемых рун на поле
 
 **Kind**: instance property of [<code>Board</code>](#Board)  
+
+***
 <a name="Board+board"></a>
 
 ### board.board : [<code>Array.&lt;Rune&gt;</code>](#Rune)
 Поле (логика)
 
 **Kind**: instance property of [<code>Board</code>](#Board)  
+
+***
 <a name="Board+clusters"></a>
 
 ### board.clusters : [<code>Array.&lt;cluster&gt;</code>](#cluster)
 Массив линий
 
 **Kind**: instance property of [<code>Board</code>](#Board)  
+
+***
 <a name="Board+countRunes"></a>
 
 ### board.countRunes : [<code>countRunes</code>](#countRunes)
 Объект содержащий количество удаленных рун сортировка по типам руны
 
 **Kind**: instance property of [<code>Board</code>](#Board)  
+
+***
 <a name="Board+addCountTypesRune"></a>
 
 ### board.addCountTypesRune(type) ⇒ [<code>countRunes</code>](#countRunes)
@@ -115,6 +130,8 @@
 ```js
 Object = {  1: 15, // 15 рун 1 типа  3: 3   // 3 руны 3 типа }
 ```
+
+***
 <a name="Board+areTheSame"></a>
 
 ### board.areTheSame(coordRuneOne, coordRuneTwo) ⇒ <code>Boolean</code>
@@ -127,18 +144,24 @@ Object = {  1: 15, // 15 рун 1 типа  3: 3   // 3 руны 3 типа }
 | coordRuneOne | [<code>coordRune</code>](#coordRune) | Координата первой руны |
 | coordRuneTwo | [<code>coordRune</code>](#coordRune) | Координата второй руны |
 
+
+***
 <a name="Board+cleanClusters"></a>
 
 ### board.cleanClusters()
 Очищает массив `clusters`
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
+
+***
 <a name="Board+cleanCountRunes"></a>
 
 ### board.cleanCountRunes()
 Очищает объект `countRunes`
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
+
+***
 <a name="Board+comparisonType"></a>
 
 ### board.comparisonType(coordRuneOne, coordRuneTwo) ⇒ <code>Boolean</code>
@@ -151,6 +174,8 @@ Object = {  1: 15, // 15 рун 1 типа  3: 3   // 3 руны 3 типа }
 | coordRuneOne | [<code>coordRune</code>](#coordRune) | Координата первой руны |
 | coordRuneTwo | [<code>coordRune</code>](#coordRune) | Координата второй руны |
 
+
+***
 <a name="Board+deleteBoard"></a>
 
 ### board.deleteBoard()
@@ -158,6 +183,8 @@ Object = {  1: 15, // 15 рун 1 типа  3: 3   // 3 руны 3 типа }
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Emits**: [<code>onDeleteClusters</code>](#Board+event_onDeleteClusters)  
+
+***
 <a name="Board+deleteClusters"></a>
 
 ### board.deleteClusters() ⇒ [<code>Array.&lt;coordRune&gt;</code>](#coordRune)
@@ -166,6 +193,8 @@ Object = {  1: 15, // 15 рун 1 типа  3: 3   // 3 руны 3 типа }
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.&lt;coordRune&gt;</code>](#coordRune) - Координаты удаленных рун  
 **Emits**: [<code>onDeleteClusters</code>](#Board+event_onDeleteClusters)  
+
+***
 <a name="Board+drop"></a>
 
 ### board.drop() ⇒ [<code>Array.Array.&lt;coordRune&gt;</code>](#coordRune)
@@ -178,6 +207,8 @@ Object = {  1: 15, // 15 рун 1 типа  3: 3   // 3 руны 3 типа }
 ```js
 coordRunes = [  [{i: 1, j: 3}, {i: 2, j: 3}],  [{i: 5, j: 2}, {i: 5, j: 3}]]
 ```
+
+***
 <a name="Board+everyComparisonType"></a>
 
 ### board.everyComparisonType(coordRune, ...coordRunes) ⇒ <code>Boolean</code>
@@ -190,6 +221,8 @@ coordRunes = [  [{i: 1, j: 3}, {i: 2, j: 3}],  [{i: 5, j: 2}, {i: 5, j: 3}]]
 | coordRune | [<code>coordRune</code>](#coordRune) | Координата основной руны |
 | ...coordRunes | [<code>coordRune</code>](#coordRune) | Координата проверямой руны |
 
+
+***
 <a name="Board+filterComparisonType"></a>
 
 ### board.filterComparisonType(isFlag, coordRune, ...coordRunes) ⇒ [<code>Array.&lt;coordRune&gt;</code>](#coordRune)
@@ -204,6 +237,8 @@ todo filterComparisonType**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**В
 | coordRune | [<code>coordRune</code>](#coordRune) | Координата основной руны |
 | ...coordRunes | [<code>coordRune</code>](#coordRune) | Координата проверямой руны |
 
+
+***
 <a name="Board+findAllClusters"></a>
 
 ### board.findAllClusters() ⇒ <code>Array.&lt;claster&gt;</code>
@@ -212,6 +247,8 @@ todo filterComparisonType**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**В
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: <code>Array.&lt;claster&gt;</code> - Массив линий (координаты рун)  
 **Emits**: [<code>onFindClusters</code>](#Board+event_onFindClusters)  
+
+***
 <a name="Board+findClusters"></a>
 
 ### board.findClusters(coordRune) ⇒ <code>Array.&lt;claster&gt;</code>
@@ -224,6 +261,8 @@ todo filterComparisonType**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**В
 | --- | --- | --- |
 | coordRune | [<code>coordRune</code>](#coordRune) | Координаты руны |
 
+
+***
 <a name="Board+findHorizontalClusters"></a>
 
 ### board.findHorizontalClusters(i, j) ⇒ <code>Array.&lt;claster&gt;</code>
@@ -237,6 +276,8 @@ todo filterComparisonType**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**В
 | i | <code>Number</code> | Номер строки |
 | j | <code>Number</code> | Номер столбца |
 
+
+***
 <a name="Board+findVerticalClusters"></a>
 
 ### board.findVerticalClusters(i, j) ⇒ <code>Array.&lt;claster&gt;</code>
@@ -250,6 +291,8 @@ todo filterComparisonType**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**В
 | i | <code>Number</code> | Номер строки |
 | j | <code>Number</code> | Номер столбца |
 
+
+***
 <a name="Board+findMoves"></a>
 
 ### board.findMoves() ⇒ [<code>Array.Array.&lt;coordRune&gt;</code>](#coordRune)
@@ -258,6 +301,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.Array.&lt;coordRune&gt;</code>](#coordRune) - Массив пар координат рун для обмена  
 **Emits**: [<code>onFindMoves</code>](#Board+event_onFindMoves)  
+
+***
 <a name="Board+generation"></a>
 
 ### board.generation([isClusters], [minMoveCount]) ⇒ [<code>Array.&lt;Rune&gt;</code>](#Rune)
@@ -272,6 +317,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | [isClusters] | <code>Boolean</code> | <code>false</code> | Установите TRUE - что бы были допустимы линии при генерации |
 | [minMoveCount] | <code>Number</code> | <code>3</code> | Количество минимальныо возможных ходов (**при большом значении параметра возможен бесконечный цикл**) |
 
+
+***
 <a name="Board+getColumn"></a>
 
 ### board.getColumn(index) ⇒ <code>Array</code>
@@ -283,6 +330,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | --- | --- | --- |
 | index | <code>Number</code> | Номер колонки |
 
+
+***
 <a name="Board+getRow"></a>
 
 ### board.getRow(index) ⇒ <code>Array</code>
@@ -294,6 +343,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | --- | --- | --- |
 | index | <code>Number</code> | Номер строки |
 
+
+***
 <a name="Board+isAdjacentRune"></a>
 
 ### board.isAdjacentRune(coordRuneOne, coordRuneTwo) ⇒ <code>Boolean</code>
@@ -306,6 +357,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | coordRuneOne | [<code>coordRune</code>](#coordRune) | Координата первой руны |
 | coordRuneTwo | [<code>coordRune</code>](#coordRune) | Координата второй руны |
 
+
+***
 <a name="Board+isInRange"></a>
 
 ### board.isInRange(...coordRunes) ⇒ <code>Boolean</code>
@@ -318,6 +371,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | --- | --- | --- |
 | ...coordRunes | [<code>coordRune</code>](#coordRune) | Координата руны |
 
+
+***
 <a name="Board+isRuneInCluster"></a>
 
 ### board.isRuneInCluster(i, j) ⇒ <code>Boolean</code>
@@ -330,6 +385,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | i | <code>Number</code> | Номер строки |
 | j | <code>Number</code> | Номер столбца |
 
+
+***
 <a name="Board+loadBoard"></a>
 
 ### board.loadBoard(savedBoard) ⇒ [<code>Array.&lt;Rune&gt;</code>](#Rune)
@@ -343,6 +400,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | --- | --- | --- |
 | savedBoard | <code>Array.Number</code> | сохраненное поле |
 
+
+***
 <a name="Board+refill"></a>
 
 ### board.refill() ⇒ [<code>Array.&lt;coordAndTypeRune&gt;</code>](#coordAndTypeRune)
@@ -351,6 +410,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.&lt;coordAndTypeRune&gt;</code>](#coordAndTypeRune) - Координаты и тип новых рун  
 **Emits**: [<code>onRefill</code>](#Board+event_onRefill)  
+
+***
 <a name="Board+someComparisonType"></a>
 
 ### board.someComparisonType(coordRune, ...coordRunes) ⇒ <code>Boolean</code>
@@ -363,6 +424,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | coordRune | [<code>coordRune</code>](#coordRune) | Координата основной руны |
 | ...coordRunes | [<code>coordRune</code>](#coordRune) | Координата проверямой руны |
 
+
+***
 <a name="Board+swap"></a>
 
 ### board.swap(coordRuneOne, coordRuneTwo) ⇒ [<code>Array.&lt;coordRune&gt;</code>](#coordRune)
@@ -377,6 +440,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | coordRuneOne | [<code>coordRune</code>](#coordRune) | Координата первой руны |
 | coordRuneTwo | [<code>coordRune</code>](#coordRune) | Координата второй руны |
 
+
+***
 <a name="Board+swapRune"></a>
 
 ### board.swapRune(coordRuneOne, coordRuneTwo) ⇒ [<code>Array.&lt;coordRune&gt;</code>](#coordRune)
@@ -391,6 +456,8 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | coordRuneOne | [<code>coordRune</code>](#coordRune) | Координата первой руны |
 | coordRuneTwo | [<code>coordRune</code>](#coordRune) | Координата второй руны |
 
+
+***
 <a name="Board+validatorSavedBoard"></a>
 
 ### board.validatorSavedBoard(savedBoard) ⇒ <code>Boolean</code>
@@ -402,58 +469,78 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | --- | --- | --- |
 | savedBoard | <code>Array.Number</code> | сохраненное поле |
 
+
+***
 <a name="Board+event_onDeleteBoard"></a>
 
 ### "onDeleteBoard"
 Вызывается после удалении поля
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+
+***
 <a name="Board+event_onLoad"></a>
 
 ### "onLoad"
 Вызывается после загрузки поля
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+
+***
 <a name="Board+event_preSwap"></a>
 
 ### "preSwap"
 Вызывается перед обменом рун
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+
+***
 <a name="Board+event_onSwap"></a>
 
 ### "onSwap"
 Вызывается после обмена рун
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+
+***
 <a name="Board+event_onDrop"></a>
 
 ### "onDrop"
 Вызывается после падения рун
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+
+***
 <a name="Board+event_onRefill"></a>
 
 ### "onRefill"
 Вызывается после пополнения поля
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+
+***
 <a name="Board+event_onDeleteClusters"></a>
 
 ### "onDeleteClusters"
 Вызывается после удаления всех линий
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+
+***
 <a name="Board+event_onFindClusters"></a>
 
 ### "onFindClusters"
 Вызывается после нахождения линии(й)
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+
+***
 <a name="Board+event_onFindMoves"></a>
 
 ### "onFindMoves"
 Вызывается после нахождения возможных ходов
 
 **Kind**: event emitted by [<code>Board</code>](#Board)  
+
+***
  })
