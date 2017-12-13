@@ -170,20 +170,23 @@ update develop
 Теги `┌( ಠ_ಠ)┘`
 | тип  | описание |
 | :--- | :--- |  
-| TODO     |  |  
-| FIXME    |  |  
-| CHANGED  |  |  
-| IDEA     |  |  
-| HACK     |  |  
-| REVIEW   |  |  
-| TEMP     |  |  
-| COMBAK   |  |  
-| BUG      |  |  
-| QUESTION |  |  
+| TODO     | todo |  
+| FIXME    | todo |  
+| CHANGED  | todo |  
+| IDEA     | todo |  
+| HACK     | todo |  
+| REVIEW   | todo |  
+| TEMP     | todo |  
+| COMBAK   | todo |  
+| BUG      | todo |  
+| QUESTION | todo |  
 
 ## Утилиты
 Для сборки дкументации используйте команду  
-`$ npm run doc`  
+`$ npm run doc` 
+
+`$ npm start`
+
 
 ## Документация по инструментам  
 [JSdoc](http://usejsdoc.org/index.html)  

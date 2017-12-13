@@ -1,7 +1,7 @@
 <a name="View"></a>
 
 ## View
-Визуальное представление игрового поляПрефикс методов | Назначение:---------------|:--------------------init            | создают объктыrender          | отрисовывают объктыclean           | стирают объкты**Easing**BackBounceCircularCubicElasticExponentialLinearQuadraticQuarticQuinticSinusoidal[| Шпаргалка по функциям плавности анимации ](http://easings.net/ru#easeOutBounce)
+todo Визуальное представление игрового поляПрефикс методов | Назначение:---------------|:--------------------init            | создают объктыrender          | отрисовывают объктыclean           | стирают объкты[| Шпаргалка по функциям плавности анимации ](http://easings.net/ru#easeOutBounce)
 
 **Kind**: global class  
 **Emits**: <code>event:View</code>  
@@ -21,7 +21,7 @@
     * [.blockRunes()](#View+blockRunes)
     * [.cleanRunes(coordRunes)](#View+cleanRunes)
     * [.cleanSuggestion()](#View+cleanSuggestion)
-    * [.getIndexs(rune)](#View+getIndexs) ⇒ [<code>coordRune</code>](#coordRune)
+    * [.getIndexs(rune)](#View+getIndexs) ⇒ <code>coordRune</code>
     * [.initRune(i, j, type)](#View+initRune) ⇒ <code>Phaser.Sprite</code>
     * [.posXRune(j)](#View+posXRune) ⇒ <code>Number</code>
     * [.posYRune(i)](#View+posYRune) ⇒ <code>Number</code>
@@ -155,7 +155,7 @@
 
 | Param | Type | Description |
 | --- | --- | --- |
-| coordRunes | [<code>Array.&lt;coordRune&gt;</code>](#coordRune) | Координаты рун |
+| coordRunes | <code>Array.&lt;coordRune&gt;</code> | Координаты рун |
 
 
 ***
@@ -169,7 +169,7 @@
 ***
 <a name="View+getIndexs"></a>
 
-### view.getIndexs(rune) ⇒ [<code>coordRune</code>](#coordRune)
+### view.getIndexs(rune) ⇒ <code>coordRune</code>
 Возвращает координаты руны в массиве
 
 **Kind**: instance method of [<code>View</code>](#View)  
@@ -246,7 +246,7 @@
 
 | Param | Type | Description |
 | --- | --- | --- |
-| coordRunes | [<code>Array.Array.&lt;coordAndTypeRune&gt;</code>](#coordAndTypeRune) | Массив пар координат рун |
+| coordRunes | <code>Array.Array.&lt;coordAndTypeRune&gt;</code> | Массив пар координат рун |
 | configSuggestionSprite | <code>Config.Sprite</code> | Конфигурация спрайта |
 
 
@@ -305,7 +305,7 @@
 
 | Param | Type | Description |
 | --- | --- | --- |
-| coordRunes | [<code>Array.&lt;coordRune&gt;</code>](#coordRune) | Координаты рун |
+| coordRunes | <code>Array.&lt;coordRune&gt;</code> | Координаты рун |
 
 
 ***
@@ -319,7 +319,7 @@
 
 | Param | Type | Description |
 | --- | --- | --- |
-| coordRunes | [<code>Array.&lt;coordRune&gt;</code>](#coordRune) | Координаты рун |
+| coordRunes | <code>Array.&lt;coordRune&gt;</code> | Координаты рун |
 
 
 ***
@@ -333,7 +333,7 @@
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| runes | [<code>Array.&lt;coordAndTypeRune&gt;</code>](#coordAndTypeRune) |  | Руны |
+| runes | <code>Array.&lt;coordAndTypeRune&gt;</code> |  | Руны |
 | [speedAnimation] | <code>Number</code> | <code>500</code> | Скорость анимации |
 | [delayAnimation] | <code>Number</code> | <code>0</code> | Задержка анимации |
 | [autoStart] | <code>Boolean</code> | <code>true</code> | Автоматический старт анимации |
@@ -354,8 +354,8 @@ let rune = {i: 1, j: 1, type: 3}this.renderRunes([rune])
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| coordRuneOne | [<code>coordRune</code>](#coordRune) |  | Координата первой руны |
-| coordRuneTwo | [<code>coordRune</code>](#coordRune) |  | Координата второй руны |
+| coordRuneOne | <code>coordRune</code> |  | Координата первой руны |
+| coordRuneTwo | <code>coordRune</code> |  | Координата второй руны |
 | configSuggestionSprite | <code>Config.Sprite</code> |  | Конфигурация спрайта |
 | [delayShow] | <code>Number</code> | <code>3500</code> | Задержка показа подсказки |
 
@@ -382,8 +382,8 @@ let rune = {i: 1, j: 1, type: 3}this.renderRunes([rune])
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| coordRuneOne | [<code>coordRune</code>](#coordRune) |  | Координата первой руны |
-| coordRuneTwo | [<code>coordRune</code>](#coordRune) |  | Координата второй руны |
+| coordRuneOne | <code>coordRune</code> |  | Координата первой руны |
+| coordRuneTwo | <code>coordRune</code> |  | Координата второй руны |
 | [speedAnimation] | <code>Number</code> | <code>500</code> | Скорость анимации |
 | [delayAnimation] | <code>Number</code> | <code>0</code> | Задержка анимации |
 
@@ -399,8 +399,8 @@ let rune = {i: 1, j: 1, type: 3}this.renderRunes([rune])
 
 | Param | Type | Description |
 | --- | --- | --- |
-| coordRuneOne | [<code>coordRune</code>](#coordRune) | Координата первой руны |
-| coordRuneTwo | [<code>coordRune</code>](#coordRune) | Координата второй руны |
+| coordRuneOne | <code>coordRune</code> | Координата первой руны |
+| coordRuneTwo | <code>coordRune</code> | Координата второй руны |
 
 
 ***

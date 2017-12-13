@@ -41,15 +41,6 @@
     * [.swap(coordRuneOne, coordRuneTwo)](#Board+swap) ⇒ [<code>Array.&lt;coordRune&gt;</code>](#coordRune)
     * [.swapRune(coordRuneOne, coordRuneTwo)](#Board+swapRune) ⇒ [<code>Array.&lt;coordRune&gt;</code>](#coordRune)
     * [.validatorSavedBoard(savedBoard)](#Board+validatorSavedBoard) ⇒ <code>Boolean</code>
-    * ["onDeleteBoard"](#Board+event_onDeleteBoard)
-    * ["onLoad"](#Board+event_onLoad)
-    * ["preSwap"](#Board+event_preSwap)
-    * ["onSwap"](#Board+event_onSwap)
-    * ["onDrop"](#Board+event_onDrop)
-    * ["onRefill"](#Board+event_onRefill)
-    * ["onDeleteClusters"](#Board+event_onDeleteClusters)
-    * ["onFindClusters"](#Board+event_onFindClusters)
-    * ["onFindMoves"](#Board+event_onFindMoves)
 
 
 <a name="new_Board_new"></a>
@@ -182,7 +173,7 @@ Object = {  1: 15, // 15 рун 1 типа  3: 3   // 3 руны 3 типа }
 Очищает поле `board` и массив линий `clusters`**! ВАЖНО** не очищает количество удалленых рун `countRunes`
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
-**Emits**: [<code>onDeleteClusters</code>](#Board+event_onDeleteClusters)  
+**Emits**: <code>Board#event:onDeleteClusters</code>  
 
 ***
 <a name="Board+deleteClusters"></a>
@@ -192,7 +183,7 @@ Object = {  1: 15, // 15 рун 1 типа  3: 3   // 3 руны 3 типа }
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.&lt;coordRune&gt;</code>](#coordRune) - Координаты удаленных рун  
-**Emits**: [<code>onDeleteClusters</code>](#Board+event_onDeleteClusters)  
+**Emits**: <code>Board#event:onDeleteClusters</code>  
 
 ***
 <a name="Board+drop"></a>
@@ -202,7 +193,7 @@ Object = {  1: 15, // 15 рун 1 типа  3: 3   // 3 руны 3 типа }
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.Array.&lt;coordRune&gt;</code>](#coordRune) - Массив пар координат обмененых рун  
-**Emits**: [<code>onDrop</code>](#Board+event_onDrop)  
+**Emits**: <code>Board#event:onDrop</code>  
 **Example**  
 ```js
 coordRunes = [  [{i: 1, j: 3}, {i: 2, j: 3}],  [{i: 5, j: 2}, {i: 5, j: 3}]]
@@ -246,7 +237,7 @@ todo filterComparisonType**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**В
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: <code>Array.&lt;claster&gt;</code> - Массив линий (координаты рун)  
-**Emits**: [<code>onFindClusters</code>](#Board+event_onFindClusters)  
+**Emits**: <code>Board#event:onFindClusters</code>  
 
 ***
 <a name="Board+findClusters"></a>
@@ -300,7 +291,7 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.Array.&lt;coordRune&gt;</code>](#coordRune) - Массив пар координат рун для обмена  
-**Emits**: [<code>onFindMoves</code>](#Board+event_onFindMoves)  
+**Emits**: <code>Board#event:onFindMoves</code>  
 
 ***
 <a name="Board+generation"></a>
@@ -310,7 +301,7 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.&lt;Rune&gt;</code>](#Rune) - Копия игрового поля `board`  
-**Emits**: [<code>onLoad</code>](#Board+event_onLoad)  
+**Emits**: <code>Board#event:onLoad</code>  
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -394,7 +385,7 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.&lt;Rune&gt;</code>](#Rune) - Копия игрового поля `board`  
-**Emits**: [<code>onLoad</code>](#Board+event_onLoad)  
+**Emits**: <code>Board#event:onLoad</code>  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -409,7 +400,7 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.&lt;coordAndTypeRune&gt;</code>](#coordAndTypeRune) - Координаты и тип новых рун  
-**Emits**: [<code>onRefill</code>](#Board+event_onRefill)  
+**Emits**: <code>Board#event:onRefill</code>  
 
 ***
 <a name="Board+someComparisonType"></a>
@@ -449,7 +440,7 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 
 **Kind**: instance method of [<code>Board</code>](#Board)  
 **Returns**: [<code>Array.&lt;coordRune&gt;</code>](#coordRune) - Координаты обмененых рун  
-**Emits**: [<code>preSwap</code>](#Board+event_preSwap), [<code>onSwap</code>](#Board+event_onSwap)  
+**Emits**: <code>Board#event:preSwap</code>, <code>Board#event:onSwap</code>  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -469,78 +460,6 @@ todo findMoves**! ВАЖНО - ЭТО В РАЗРАБОТКЕ !**Возвра�
 | --- | --- | --- |
 | savedBoard | <code>Array.Number</code> | сохраненное поле |
 
-
-***
-<a name="Board+event_onDeleteBoard"></a>
-
-### "onDeleteBoard"
-Вызывается после удалении поля
-
-**Kind**: event emitted by [<code>Board</code>](#Board)  
-
-***
-<a name="Board+event_onLoad"></a>
-
-### "onLoad"
-Вызывается после загрузки поля
-
-**Kind**: event emitted by [<code>Board</code>](#Board)  
-
-***
-<a name="Board+event_preSwap"></a>
-
-### "preSwap"
-Вызывается перед обменом рун
-
-**Kind**: event emitted by [<code>Board</code>](#Board)  
-
-***
-<a name="Board+event_onSwap"></a>
-
-### "onSwap"
-Вызывается после обмена рун
-
-**Kind**: event emitted by [<code>Board</code>](#Board)  
-
-***
-<a name="Board+event_onDrop"></a>
-
-### "onDrop"
-Вызывается после падения рун
-
-**Kind**: event emitted by [<code>Board</code>](#Board)  
-
-***
-<a name="Board+event_onRefill"></a>
-
-### "onRefill"
-Вызывается после пополнения поля
-
-**Kind**: event emitted by [<code>Board</code>](#Board)  
-
-***
-<a name="Board+event_onDeleteClusters"></a>
-
-### "onDeleteClusters"
-Вызывается после удаления всех линий
-
-**Kind**: event emitted by [<code>Board</code>](#Board)  
-
-***
-<a name="Board+event_onFindClusters"></a>
-
-### "onFindClusters"
-Вызывается после нахождения линии(й)
-
-**Kind**: event emitted by [<code>Board</code>](#Board)  
-
-***
-<a name="Board+event_onFindMoves"></a>
-
-### "onFindMoves"
-Вызывается после нахождения возможных ходов
-
-**Kind**: event emitted by [<code>Board</code>](#Board)  
 
 ***
  })

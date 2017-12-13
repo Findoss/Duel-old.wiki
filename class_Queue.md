@@ -43,7 +43,7 @@
 | --- | --- | --- |
 | context | <code>Object</code> | Контекст в котором будет исполняться анимация/команда |
 | command | <code>String</code> | Название команды/анимации |
-| isBlocking | <code>Boolean</code> | TRUE - блокирущий режим                             FALSE - НЕ блокирущий режим |
+| isBlocking | <code>Boolean</code> | TRUE - блокирущий режим                             FALSE - НЕ блокирущий режим (запускает сразу следущюю анимацию) |
 | ...args | <code>\*</code> | Параметры команды/анимации |
 
 
