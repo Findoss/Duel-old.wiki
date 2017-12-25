@@ -1,18 +1,7 @@
 # Техническая часть
 
-## Платформа
-Браузер
-
-## Клиент
-Phaser.js (на рассмотрении)
-
-## Сервер
-Node.js  
-Socket.io  
-Express.js
-
 ## Структура проекта
-`│  ├─  └─`
+`│  ├─  └─  •••`
 
 ```
 ├─client
@@ -20,10 +9,7 @@ Express.js
 │	├─images
 │	├─scripts
 │	│	├─classes
-│	│	│	├─board.js
-│	│	│	├─player.js
 │	│	│	├─queue.js
-│	│	│	├─rune.js
 │	│	│	├─stroke.js
 │	│	│	├─view.js
 │	│	│	└─view_player.js
@@ -33,7 +19,7 @@ Express.js
 │	│	│	├─preloader.js
 │	│	│	└─sandbox.js
 │	│	├─config.js
-│	│	├─debug.js
+│	│	│	└─debug.js
 │	│	├─main.js
 │	│	├─textures.js
 │	│	└─utils.js
@@ -46,6 +32,7 @@ Express.js
 │	└─?
 ├─docs
 │	├─class_*.md
+│	├─•••
 │	└─Home.md
 ├─media
 │	├─battle_gameplay.png
@@ -53,8 +40,14 @@ Express.js
 │	├─graphic.png
 │	└─last_result.gif
 ├─node_modules
+│	└─•••
 ├─server
 │	├─configs
+│	│	└─debug.js
+│	├─classes
+│	│	├─board.js
+│	│	├─player.js
+│	│	└─rune.js
 │	├─logs
 │	└─index.js
 ├─tests
@@ -71,7 +64,7 @@ Express.js
 
 ## Разворачивание проекта
 0. `install node.js`
-0. `$ npm i`
+0. `$ npm install `
 
 ## Графика
 Растровая.  
@@ -167,26 +160,26 @@ update develop
 Позиция (положение на экроне) → x (horizontal), y (vertical)  
 Индексы (положение в массиве) → i (row), j (colomn)  
 
-Теги `┌( ಠ_ಠ)┘`
+Теги  
+
 | тип  | описание |
 | :--- | :--- |  
-| TODO     | todo |  
-| FIXME    | todo |  
+| TODO     | доделать |  
+| FIXME    | исправить |  
 | CHANGED  | todo |  
-| IDEA     | todo |  
+| IDEA     | обратить внимание |  
 | HACK     | todo |  
-| REVIEW   | todo |  
-| TEMP     | todo |  
-| COMBAK   | todo |  
-| BUG      | todo |  
-| QUESTION | todo |  
+| REVIEW   | оптимизировать |  
+| TEMP     | временно |  
+| COMBAK   | вернуться |  
+| BUG      | ошибка |  
+| QUESTION | вопрос |  
 
 ## Утилиты
-Для сборки дкументации используйте команду  
+Для запуска сервера  
+`$ npm start`  
+Для сборки дкументации  
 `$ npm run doc` 
-
-`$ npm start`
-
 
 ## Документация по инструментам  
 [JSdoc](http://usejsdoc.org/index.html)  
