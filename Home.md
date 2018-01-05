@@ -63,8 +63,20 @@
 ```
 
 ## Разворачивание проекта
-0. `install node.js`
-0. `$ npm install `
+Развернуть мастер ветку  
+`$ git clone https://github.com/Findoss/Duel.git Duel-master`  
+`$ cd duel-master`  
+`$ cd app`  
+`$ npm i`  
+`$ bower i`  
+`open broswer client/index.html`
+
+Развернуть dev ветку  
+`$ git clone https://github.com/Findoss/Duel.git Duel-dev -b dev`  
+`$ cd duel-dev`  
+`$ npm i`  
+`$ npm start` // запустит серв на localhost:8080  
+`open broswer client/index.html`
 
 ## Графика
 Растровая.  
