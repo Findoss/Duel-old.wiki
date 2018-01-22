@@ -63,25 +63,37 @@
 ```
 
 ## Разворачивание проекта
-Развернуть мастер ветку  
-`$ git clone https://github.com/Findoss/Duel.git Duel-master`  
-`$ cd duel-master`  
-`$ cd app`  
-`$ npm i`  
-`$ bower i`  
-`open broswer client/index.html`
+Клонируем проект  
+```
+$ git clone https://github.com/Findoss/Duel.git Duel
+```
+```
+$ cd duel
+```
 
-Развернуть dev ветку  
-`$ git clone https://github.com/Findoss/Duel.git Duel-dev -b dev`  
-`$ cd duel-dev`  
-`$ npm i`  
-`$ npm start` // запустит серв на localhost:8080  
-`open broswer client/index.html`
+Создем все удаленные ветки локально и обновим их  
+```
+$ for b in \`git branch -r | grep -v -- \'->\'\`; do git branch --track ${b##origin/} $b; done
+```
+```
+$ git fetch --all
+```
 
-## Графика
-Растровая.  
-Формат png.  
-Цветовая схема RGBa.  
+Установим все зависимости  
+```
+$ npm i
+```
+
+Запускаем проект для dev  
+```
+$ npm start 
+```
+```
+$ npm run client 
+```
+```
+open broswer localhost:8000  
+```
 
 ## Требование к GIT
 ![branches](https://habrastorage.org/storage/4bf7e68c/49e29c35/3a01bd6b/782a1be3.png)
@@ -162,12 +174,11 @@ update develop
 
 
 ## Требование к коду
-[![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
+[![Airbnb JavaScript Style Guide](https://img.shields.io/badge/code%20style-airbnb-green.svg)](https://github.com/airbnb/javascript)
 
 ### Именование
 Именование файлов строчными буквами, разделитель - нижнее подчеркивание ( _ )  
 Именование селекторов в стилях строчными буквами, разделитель - дефис ( - )  
-Именование в JS по стандарту [standardjs.com](https://standardjs.com)  
 
 Позиция (положение на экроне) → x (horizontal), y (vertical)  
 Индексы (положение в массиве) → i (row), j (colomn)  
@@ -188,12 +199,23 @@ update develop
 | QUESTION | вопрос |  
 
 ## Утилиты
-Для запуска сервера  
-`$ npm start`  
 Для сборки дкументации  
 `$ npm run doc` 
 
+## Вклад
+| шаг | действие                             | подсказка                           |
+|:--- |:------------------------------------ |:----------------------------------- |
+| 1   | Создайте ответвление проекта         | fork                                |
+| 2   | Клонируйте проект                    | `$ git <you-fork> clone`            |
+| 3   | Создайте свою ветку функциональности | `$ git checkout -b my-new-feature`  |
+| 4   | Напишите тесты                       |                                     |
+| 5   | Внесите изменения                    |                                     |
+| 6   | Зафиксируйте свои изменения          | `$ git commit -am 'Add some feature'` |
+| 7   | Загрузите изменения                  | `$ git push origin my-new-feature`    |
+| 8   | Создать новый запрос на добавление   | Create new Pull Request             |
+
 ## Документация по инструментам  
+[ESlint](https://eslint.org)  
 [JSdoc](http://usejsdoc.org/index.html)  
 [JSdoc to markdown](https://github.com/jsdoc2md/jsdoc-to-markdown)  
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
