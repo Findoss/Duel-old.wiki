@@ -73,7 +73,7 @@ $ cd duel
 
 Создем все удаленные ветки локально и обновим их  
 ```
-$ for b in \`git branch -r | grep -v -- \'->\'\`; do git branch --track ${b##origin/} $b; done
+$ for b in `git branch -r | grep -v -- '->'`; do git branch --track ${b##origin/} $b; done
 ```
 ```
 $ git fetch --all
